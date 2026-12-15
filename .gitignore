@@ -1,0 +1,41 @@
+# Unity 生成目录（体积大且可重建）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# 必须保留的元数据
+!/[Aa]ssets/**/*.meta
+
+# IDE / 生成文件
+.vs/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.bak
+
+# 误建在工程里的嵌套空仓库目录
+/[胡闹厨房]/
+
+# 构建产物
+*.apk
+*.aab
+*.unitypackage
+*.app

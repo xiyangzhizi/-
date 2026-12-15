@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aad0ffcc2a7233499e5aaea19206ba3, type: 3}
+  m_Name: Frying Recipe List
+  m_EditorClassIdentifier: Assembly-CSharp::FryingRecipeSO
+  List:
+  - input: {fileID: 11400000, guid: 5d2f9c1b7a4e43068c3d1f2b6a4e9d07, type: 2}
+    output: {fileID: 11400000, guid: 1b7e4a2c9d5f4318a6e0c3b2d4f75981, type: 2}
+    fryingTime: 5
+  - input: {fileID: 11400000, guid: 1b7e4a2c9d5f4318a6e0c3b2d4f75981, type: 2}
+    output: {fileID: 11400000, guid: 8a3c1f5e7b2d4906ab73c1d4e5f67890, type: 2}
+    fryingTime: 4
